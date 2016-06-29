@@ -29,7 +29,6 @@ Example YAML config file:
 
 ![](https://raw.githubusercontent.com/dxsg/sg_fed_db/admin-roles/screenshots/Screen%20Shot%202016-06-29%20at%204.23.03%20PM.png?token=AS_rMH6j4uQ7EsrHH4cbH4CKTwP3Hivhks5XfZL7wA%3D%3D)
 
-##### Running the archiving script
 
 Usage:
 
@@ -44,5 +43,5 @@ python sfdb_update_cohorts.py --config=sfdb_config.yml
 
 During the archival step, all folders in the working project will be copied into a date/time labeled sub-folder in the archive project. The working folder will then be erased, and the `summaryfile.txt` files in all contributor projects will then be copied to the working project into their respective cohort-labeled folders. Please note that there can only be one `summaryfile.txt` file per cohort - the archiving script will raise an error if there either exists no or more than 1 such files in a cohort.
 
-##### Note
+##### Note:
 Due to current DNAnexus platform project rules, each project can only contain at most one copy of each file. Therefore, only `summaryfile.txt` files that do not already exist in the archive project will be archived.
