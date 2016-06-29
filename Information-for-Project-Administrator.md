@@ -2,12 +2,29 @@
 
 The project administrator is a super-user in the Federated Database project, whose role is to oversee and manage the federated query process. The administrator has `READ` access to consolidated database from all data contributors against which search queries are issued.
 
-## Archiving Current Working Project/Re-consolidating Files From Contributor Databases 
+## Working Project Structure
 
-The archival script (sfdb_update_cohorts.py) takes all current files in the working project and copies them into an date/time-labeled archive folder in the archive project. The summaryfile.txt files in all contributor projects will then be copied into the working project into their respective folders. This step ensures that the working project is maintained at an updated state, and should be performed every quarterly.
+The working folder comprises contributor sub-folders labeled `Institution_CohortName` with no special characters in the label, for example, HospitalA_CohortA. Each sub-folder contains a single summary file (summaryfile.txt) containing the information specific to that cohort.
 
-##
-### Working Project Structure
+Example working project:
 
-The working folder comprises contributor sub-folders labeled <Institution>_<Cohort_Name> with no special characters in the label, for example, HospitalA_CohortA. Each sub-folder contains a single summary file ("summaryfile.txt") containing the information specific to that cohort.
 
+![](https://raw.githubusercontent.com/dxsg/sg_fed_db/admin-roles/screenshots/Screen%20Shot%202016-06-29%20at%203.50.29%20PM.png?token=AS_rMPndxApldF7z8bKZYY8bWu81mVd6ks5XfY6owA%3D%3D)
+
+
+## Archive Project Structure
+
+The archive project is a repository to contain all previous versions of the working project. The archive project comprises date/time-labeled folders, each of which contains folders in the working project at the time when the archival script was run. Each of these folders is labeled `DateFormat_Institution_CohortName`. 
+
+Example archive project:
+
+
+![](https://raw.githubusercontent.com/dxsg/sg_fed_db/admin-roles/screenshots/Screen%20Shot%202016-06-29%20at%204.04.18%20PM.png?token=AS_rMLF7MfoL7a7dBVQ0pfI2vIiqVw_Pks5XfY63wA%3D%3D)
+
+
+The project administrator is responsible for ensuring that the working project is maintained at an updated state; the archiving script (`sfdb_update_cohorts.py`) should be run at least once per quarter to update the working project with new contributor cohorts.
+
+During the archival step, all folders in the working project will be copied into a date/time labeled sub-folder in the archive project. The working folder will then be erased, and the `summaryfile.txt` files in all contributor projects will then be copied to the working project into their respective cohort-labeled folders. Please note that there can only be one `summaryfile.txt` file per cohort - the archiving script will raise an error if there either exists no or more than 1 such files in a cohort.
+
+##### Note:
+Due to current DNAnexus platform project rules, each project can only contain at most one copy of each file. Therefore, only `summaryfile.txt` files that do not already exist in the archive project will be archived.
