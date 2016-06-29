@@ -2,9 +2,19 @@
 
 The project administrator is a super-user in the Federated Database project, whose role is to oversee and manage the federated query process. The administrator has `READ` access to consolidated database from all data contributors against which search queries are issued.
 
+## Contributor project structure
+
+Each contributor project represents an institution, and each folder in the project represents a cohort for that institution. Each cohort folder has to contain a single summary file (`summaryfile.txt`) and may contain other relevant files.
+
+Example contributor project:
+
+
+![](https://raw.githubusercontent.com/dxsg/sg_fed_db/admin-roles/screenshots/Screen%20Shot%202016-06-29%20at%204.52.38%20PM.png?token=AS_rMA1R8Djqwqjyw2_fgu4qLIyphRlwks5XfZn3wA%3D%3D)
+
+
 ## Working project structure
 
-The working folder comprises contributor sub-folders labeled `Institution_CohortName` with no special characters in the label, for example, HospitalA_CohortA. Each sub-folder contains a single summary file (summaryfile.txt) containing the information specific to that cohort.
+The working folder comprises contributor sub-folders labeled `Institution_CohortName` with no special characters in the label, for example, HospitalA_CohortA. Each sub-folder contains a single summary file (`summaryfile.txt`) containing the information specific to that cohort.
 
 Example working project:
 
@@ -41,7 +51,7 @@ Example:
 python sfdb_update_cohorts.py --config=sfdb_config.yml 
 </pre>
 
-During the archival step, all folders in the working project will be copied into a date/time labeled sub-folder in the archive project. The working folder will then be erased, and the `summaryfile.txt` files in all contributor projects will then be copied to the working project into their respective cohort-labeled folders. Please note that there can only be one `summaryfile.txt` file per cohort - the archiving script will raise an error if there either exists no or more than 1 such files in a cohort.
+During the archival step, all folders in the working project will be copied into a date/time labeled sub-folder in the archive project. The working folder will then be erased, and the `summaryfile.txt` files in each contributor cohort will then be copied to the working project into their respective cohort-labeled folders. Please note that there can only be one `summaryfile.txt` file per cohort - the archiving script will raise an error if there either exists no or more than 1 such files in a cohort.
 
 ##### Note:
 Due to current DNAnexus platform project rules, each project can only contain at most one copy of each file. Therefore, only `summaryfile.txt` files that do not already exist in the archive project will be archived.
