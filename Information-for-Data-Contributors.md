@@ -33,4 +33,4 @@ Each contributor project represents an institution, and each folder in the proje
 Example contributor project:
 
 
-![](https://raw.githubusercontent.com/dxsg/sg_fed_db/admin-roles/screenshots/Screen%20Shot%202016-06-29%20at%204.52.38%20PM.png?token=AS_rMA1R8Djqwqjyw2_fgu4qLIyphRlwks5XfZn3wA%3D%3D)
+![](https://cloud.githubusercontent.com/assets/19917616/16534216/fe49b548-3f92-11e6-836f-088c04c29646.png)
