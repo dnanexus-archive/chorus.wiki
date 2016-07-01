@@ -25,3 +25,12 @@ It is **imperative** that you follow the organization structure below for files 
 - For every **cohort** that you're contributing (healthy and case for a single study should be considered as 2 distinct cohorts), create a folder directly under `root` with an alphanumeric identifier for the cohort.
 - Deposit the cohort vcf into the corresponding folder
 - Execute the cohort vcf --> Database applet *instructions forthcoming*
+
+## Contributor project structure
+
+Each contributor project represents an institution, and each folder in the project represents a cohort for that institution. Each cohort folder has to contain a single summary file (`summaryfile.txt`) and may contain other relevant files.
+
+Example contributor project:
+
+
+![](https://raw.githubusercontent.com/dxsg/sg_fed_db/admin-roles/screenshots/Screen%20Shot%202016-06-29%20at%204.52.38%20PM.png?token=AS_rMA1R8Djqwqjyw2_fgu4qLIyphRlwks5XfZn3wA%3D%3D)
