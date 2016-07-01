@@ -2,15 +2,6 @@
 
 The project administrator is a super-user in the Federated Database project, whose role is to oversee and manage the federated query process. The administrator has `READ` access to consolidated database from all data contributors against which search queries are issued.
 
-## Contributor project structure
-
-Each contributor project represents an institution, and each folder in the project represents a cohort for that institution. Each cohort folder has to contain a single summary file (`summaryfile.txt`) and may contain other relevant files.
-
-Example contributor project:
-
-
-![](https://raw.githubusercontent.com/dxsg/sg_fed_db/admin-roles/screenshots/Screen%20Shot%202016-06-29%20at%204.52.38%20PM.png?token=AS_rMA1R8Djqwqjyw2_fgu4qLIyphRlwks5XfZn3wA%3D%3D)
-
 
 ## Working project structure
 
