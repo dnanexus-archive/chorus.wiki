@@ -14,7 +14,7 @@ Example contributor project:
 
 ## Working project structure
 
-The working folder comprises contributor sub-folders labeled `Institution_CohortName` with no special characters in the label, for example, HospitalA_CohortA. Each sub-folder contains a single summary file (`summaryfile.txt`) containing the information specific to that cohort.
+The working project comprises contributor sub-folders labeled `Institution_CohortName` with no special characters in the label, for example, HospitalA_CohortA. Each sub-folder contains a single summary file (`summaryfile.txt`) containing the information specific to that cohort.
 
 Example working project:
 
@@ -51,7 +51,7 @@ Example:
 python sfdb_update_cohorts.py --config=sfdb_config.yml 
 </pre>
 
-During the archival step, all folders in the working project will be copied into a date/time labeled sub-folder in the archive project. The working folder will then be erased, and the `summaryfile.txt` files in each contributor cohort will then be copied to the working project into their respective cohort-labeled folders. Please note that there can only be one `summaryfile.txt` file per cohort - the archiving script will raise an error if there either exists no or more than 1 such files in a cohort.
+During the archival step, all folders in the working project will be copied into a date/time labeled sub-folder in the archive project. All files and folders in working project will then be deleted, and the `summaryfile.txt` files in each contributor cohort (each folder in the contributor project) will then be copied to the working project into their respective cohort-labeled folders. Please note that there can only be one `summaryfile.txt` file per cohort - the archiving script will raise an error if there either exists no or more than 1 such files in a cohort.
 
 ##### Note:
 Due to current DNAnexus platform project rules, each project can only contain at most one copy of each file. Therefore, only `summaryfile.txt` files that do not already exist in the archive project will be archived.
