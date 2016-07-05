@@ -1,4 +1,4 @@
-*This file describes how to name cohorts in a systematic matter*
+*This file describes how to name cohorts in a systematic manner*
 
 Standardized abbreviations
 -----------
