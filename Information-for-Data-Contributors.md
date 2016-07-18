@@ -28,7 +28,7 @@ It is **imperative** that you follow the organization structure below for files 
 
 ## Contributor Project Structure
 
-Each contributor project represents an institution, and each folder in the project represents a cohort for that institution. Each cohort folder has to contain a single summary file (`summaryfile.txt`) and may contain other relevant files.
+Each contributor project represents an institution, and each folder in the project represents a cohort for that institution. Each cohort folder has to contain at least one summary file (`summaryfile.txt`) and may contain other relevant files.
 
 Example contributor project:
 
