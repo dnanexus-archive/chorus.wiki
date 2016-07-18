@@ -50,7 +50,7 @@ Example:
 python sfdb_update_cohorts.py --config=sfdb_config.yml 
 </pre>
 
-During the cohort updating step, all folders in the working project will be copied into a date/time labeled sub-folder in the archive project. All files and folders in working project will then be deleted, and the `summaryfile.txt` files in each contributor cohort (each folder in the contributor project) will then be copied to the working project into their respective cohort-labeled folders. Please note that there can only be one `summaryfile.txt` file per cohort - the cohort updating script will raise an error if there either exists no or more than 1 such files in a cohort.
+During the cohort updating step, all folders in the working project will be copied into a date/time labeled sub-folder in the archive project. All files and folders in working project will then be deleted, and the `summaryfile.txt` files in each contributor cohort (each folder in the contributor project) will then be copied to the working project into their respective cohort-labeled folders. Please note that there can only be one `summaryfile.txt` file per cohort - the cohort updating script will raise a warning if there exists no such file in a cohort.
 
 ##### Note:
 Due to current DNAnexus platform project rules, each project can only contain at most one copy of each file. Therefore, only `summaryfile.txt` files that do not already exist in the archive project will be archived.
