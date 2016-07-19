@@ -62,8 +62,10 @@ SGFD queries can be easily batched so that multiple files can be processed in an
 
 As before, make sure you have the DNAnexus SDK installed and have logged into your DNAnexus account through `dx login`.
 
+Remember, these files must first be uploaded onto a DNAnexus project. You're operating on files on DNAnexus, and not on your local machine.
+
 ``` shell
-INPUT_FOLDER="/path/to/input/folder"
+INPUT_FOLDER="DNAnexus_project_name_or_id:/path/to/input/folder"
 
 # Choose the appropriate build of the input (hg19/hg38)
 BUILD="hg38"
