@@ -48,11 +48,11 @@ Here's a bit more explanation on each of the components on this command
 
 ```
 dx run app-sgfd_query: Execute the SGFD query app
--iinput_vcf: [input specification] Path (or optimally a file-id) for the input VCF file.
--ibuild: [input specification] Reference genome build used in generating the input VCF (hg19/hg38).
---folder: [output redirection] Output folder  where output files from the app will be uploaded to.
---yes: [flag] Suppress interactive prompts.
---brief: [flag] Print the job ID of the launched job, without other verbose logging.
+-iinput_vcf: Path (or optimally a file-id) for the input VCF file.
+-ibuild: Reference genome build used in generating the input VCF (hg19/hg38).
+--folder: Output folder  where output files from the app will be uploaded to.
+--yes: Suppress interactive prompts.
+--brief: Print the job ID of the launched job, without other verbose logging.
 ```
 
 Once the job is launched, a job-id of the form `job-XXYY` will be printed to the stdout. You can monitor the progress of this job on the command line using the `dx watch` command ([reference](https://wiki.dnanexus.com/Command-Line-Client/Index-of-dx-Commands#watch)).
