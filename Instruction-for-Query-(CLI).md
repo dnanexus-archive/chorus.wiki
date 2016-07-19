@@ -40,18 +40,19 @@ Like before, log in to your DNAnexus account and navigate to a project where you
 
 Execute the following command to launch the query app:
 ```
-dx run app-sgfd_query -iinput_vcf="<path/to/input/VCF>" -ibuild="hg38" --folder "<path/to/output/folder>" --yes --brief
+dx run app-sgfd_query -iinput_vcf="<path/to/input/VCF>" -ibuild="hg38" \
+                      --folder "<path/to/output/folder>" --yes --brief
 ```
 
 Here's a bit more explanation on each of the components on this command
 
 ```
 dx run app-sgfd_query: Execute the SGFD query app
--iinput_vcf: [input specification] Specify the path (or optimally a file-id) for the input VCF file.
--ibuild: [input specification] Specify the reference genome build used in generating the input VCF (hg19/hg38).
---folder: [output redirection] Specify the output folder in the current DNAnexus project where output files from the app will be uploaded to.
---yes: [flag] Suppress interactive prompts
---brief: [flag] Print the job ID of the launched job, without other verbose logging
+-iinput_vcf: [input specification] Path (or optimally a file-id) for the input VCF file.
+-ibuild: [input specification] Reference genome build used in generating the input VCF (hg19/hg38).
+--folder: [output redirection] Output folder  where output files from the app will be uploaded to.
+--yes: [flag] Suppress interactive prompts.
+--brief: [flag] Print the job ID of the launched job, without other verbose logging.
 ```
 
 Once the job is launched, a job-id of the form `job-XXYY` will be printed to the stdout. You can monitor the progress of this job on the command line using the `dx watch` command ([reference](https://wiki.dnanexus.com/Command-Line-Client/Index-of-dx-Commands#watch)).
@@ -73,7 +74,8 @@ BUILD="hg38"
 # List all vcf files in the $INPUT_FOLDER
 # Trigger sgfd_query for each input vcf file
 for file in $(dx ls $INPUT_FOLDER "*.vcf"); do
-  dx run app-sgfd_query -iinput_vcf="$INPUT_FOLDER/$file" -ibuild=$BUILD --folder "<path/to/output/folder> --yes --brief
+  dx run app-sgfd_query -iinput_vcf="$INPUT_FOLDER/$file" -ibuild=$BUILD \
+                        --folder "<path/to/output/folder> --yes --brief
 done
 ```
 
