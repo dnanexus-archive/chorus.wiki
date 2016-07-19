@@ -16,7 +16,12 @@ The SGFD Query app is open to selected users during the current beta-testing pha
 
 To check whether you have access to the **SGFD_Query** app, log in to your DNAnexus account through our [login page](https://platform.dnanexus.com/); navigate to any project or create a new project.
 
-Once you're situated in a project, click the green **Start Analysis** button, a pop-up list of available tools will appear. Scroll through the list of `Installed Apps` to check that the app **"SG Federated Database Query"** is found within the list of apps you have access to. If you don't see an app of this name, you may not have access to this app at the moment. To request access, please contact Jack Ow (owjl@gis.a-star.edu.sg) and Yifei Men (ymen@dnanexus.com). 
+Once you're situated in a project, click the green **Start Analysis** button (red box below).
+![start_analysis](https://cloud.githubusercontent.com/assets/13123683/16968228/59ea7058-4dc2-11e6-8d3c-5e81780fed2f.png)
+
+A pop-up list of available tools will appear. Type "SG Federated Database Query" (or a substring of it) in the search box to check that **"SG Federated Database Query"** is found within the list of apps you have access to. 
+
+If you don't see an app of this name, you may not have access to this app at the moment. To request access, please contact Jack Ow (owjl@gis.a-star.edu.sg) and Yifei Men (ymen@dnanexus.com). 
 
 ### Running the Query app
 
