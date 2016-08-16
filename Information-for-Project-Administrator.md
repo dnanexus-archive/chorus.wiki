@@ -2,6 +2,10 @@
 
 The project administrator is a super-user in the Federated Database project, whose role is to oversee and manage the federated query process. The administrator has, minimally, `VIEW` access privileges to consolidated database from all data contributors against which search queries are issued, `ADMINISTRATOR` privileges to the working project, and `CONTRIBUTE` privileges to the archive project.
 
+Additionally, the project administrator is responsible for managing users who will be granted access to the SGFD Query app. This is done through adding / removing members from the org `org-sgfd_beta`. Note that this org is used for beta testers currently, but may change as we formalize the SGFD process. The administrator's user account should be org admins for these orgs.
+
+The project administrator is associated with the account `user-sgfd_admin`.
+
 ## Routine of Updating Cohorts
 
 The most routine job of the project administrator is to update and consolidate cohorts from data contributors for the SGFD project. This may happen at regular intervals, or in an ad-hoc manner. The update process is broken into the following main steps:
@@ -37,6 +41,24 @@ dx build applets/sgfd_query/ --app --publish
 # Replace X.Y.Z with the appropriate version number
 dx api app-sgfd_query/X.Y.Z delete '{}'
 ```
+
+## User management
+
+To create a new account associated with the `sgfd_beta` org:
+
+```
+# Replace CAPITALIZED fields with appropriate values
+dx new user --email ABC@XYZ.COM--first FIRST_NAME --last LAST_NAME --username USER_NAME --org org-sgfd_beta --allow-billable-activities
+```
+
+To add a member (who has an existing DNAnexus account):
+
+`dx add member org-sgfd_beta user-XYZ --level MEMBER --allow-billable-activities`
+
+To remove a member (who is currently in the SGFD org):
+
+`dx remove member org-sgfd_beta user-XYZ`
+
 ## Working Project Structure
 
 The working project comprises contributor sub-folders labeled `Institution_CohortName` with no special characters in the label, for example, HospitalA_CohortA. Each sub-folder contains a single summary file (`summaryfile.txt`) containing the information specific to that cohort.
