@@ -1,8 +1,42 @@
 ## Role of the Project Administrator
 
-The project administrator is a super-user in the Federated Database project, whose role is to oversee and manage the federated query process. The administrator has `VIEW` access privileges to consolidated database from all data contributors against which search queries are issued, `ADMINISTRATOR` privileges to the working project, and `CONTRIBUTE` privileges to the archive project.
+The project administrator is a super-user in the Federated Database project, whose role is to oversee and manage the federated query process. The administrator has, minimally, `VIEW` access privileges to consolidated database from all data contributors against which search queries are issued, `ADMINISTRATOR` privileges to the working project, and `CONTRIBUTE` privileges to the archive project.
 
+## Routine of Updating Cohorts
 
+The most routine job of the project administrator is to update and consolidate cohorts from data contributors for the SGFD project. This may happen at regular intervals, or in an ad-hoc manner. The update process is broken into the following main steps:
+
+**Populate the working project**: pull data from contributor projects into a working project, which will be then used as a resource container for the query app.
+
+To do this, on the command line:
+
+```shell
+# Log into the project administrator DNAnexus account
+dx login
+
+# Perform update/archival of cohort data using the script included in this repo
+# More information can be found in later sections of this wiki
+python sfdb_update_cohorts.py -c sfdb_config.yml
+```
+
+**Publish an updated query app**: Publish a new version of the SGFD_Query app, which takes a snapshot of the most updated working project.
+
+First, ensure that the `resources` field in the `dxapp.json` file of the SGFD_Query app points to the correct working project ID which should be used to issue the query against.
+
+Next, update the `version` field of the `dxapp.json` file to accurately version the current release:
+
+Lastly, (using the project administrator account), build and publish a new version of the SGFD Query app
+
+```shell
+dx build applets/sgfd_query/ --app --publish
+```
+
+**Delete older version of the SGFD Query app**: where applicable
+
+```shell
+# Replace X.Y.Z with the appropriate version number
+dx api app-sgfd_query/X.Y.Z delete '{}'
+```
 ## Working Project Structure
 
 The working project comprises contributor sub-folders labeled `Institution_CohortName` with no special characters in the label, for example, HospitalA_CohortA. Each sub-folder contains a single summary file (`summaryfile.txt`) containing the information specific to that cohort.
