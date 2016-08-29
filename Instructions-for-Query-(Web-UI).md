@@ -2,7 +2,9 @@ The following document walks through the steps for running a query against the S
 
 ### Pre-requisite
 
-SGFD queries are powered by *DNAnexus*. You need to have a DNAnexus account in order to perform queries. You can register for a trial account here: https://platform.dnanexus.com/signmeup
+SGFD queries are powered by *DNAnexus*. You need to have a DNAnexus account in order to perform queries. 
+
+If you have not agreed to the terms of use, please contact Pauline Ng (ngpc4@gis.a-star.edu.sg) and Jack Ow (owjl@gis.a-star.edu.sg) to agree to the policy of use for SGFD queries, and an account will be created for you.
 
 ### Input files
 
