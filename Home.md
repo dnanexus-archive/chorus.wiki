@@ -7,9 +7,6 @@
 
 The Singapore Federated Database is a system for federated search across genotype frequency databases shared by multiple entities including research laboratories, hospitals and diagnostic providers. 
 
-The diagram below presents the general vision of this project
-![screen shot 2016-06-14 at 1 44 41 pm](https://cloud.githubusercontent.com/assets/13123683/16059077/43a76ae6-3236-11e6-85b6-68a106fd34db.png)
-
 ## Use Cases 
 
 *content forthcoming*
