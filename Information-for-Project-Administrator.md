@@ -42,6 +42,16 @@ dx build applets/sgfd_query/ --app --publish
 dx api app-sgfd_query/X.Y.Z delete '{}'
 ```
 
+**Continuous Integration and Regression Testing**
+
+This repo has been set up for CI test using [Travis CI](https://travis-ci.org/dxsg/sg_fed_db).
+
+All code push to any branch of repo as well as pull requests (as long as it preserves the `.travis.yml` file), should trigger an automatic build of the regression test on the Travis CI system. 
+
+Currently, the regression test is minimal, and only ensures that the latest version of the `SGFD_Query` app, available in the global namespace, runs successfully to completion on a small VCF file. Of note is that this runs the default version of `SGFD_Query`, which is typically the latest version to be published. It is the project administrator's responsibility to ensure that the default version is the desired version to be tested again.
+
+Future improvements may examine more fine-grained figures of merit.
+
 ## User management
 
 To create a new account associated with the `sgfd_beta` org:
