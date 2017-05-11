@@ -1,6 +1,6 @@
 ## Data Contributors
 
-Data contributors are organizations who contribute cohort genotype frequency information to the Singapore Federated Database project.
+Data contributors are organizations who contribute cohort genotype frequency information to the CHORUS project.
 
 ## Types of Data Accepted
 
@@ -10,15 +10,15 @@ Cohort vcf (multi-column VCFs) without AF annotations in the INFO field is also 
 
 *Sample input forthcoming*
 
-If you're contributing other information types, please contact the administrators of the Singapore Federated Database project for case-by-case processing.
+If you're contributing other information types, please contact the administrators of the CHORUS project for case-by-case processing.
 
 *Further content forthcoming*
 
 ## Gaining access to DNAnexus and File Upload
 
-A member of the Singapore Federated Database team will be in touch with you to set up your DNAnexus account and associated credentials. DNAneux is the platform where data will be stored in a secure and compliant manner.
+A member of the CHORUS team will be in touch with you to set up your DNAnexus account and associated credentials. DNAnexus is the platform where data will be stored in a secure and compliant manner.
 
-Each data contributor will have 1 project on DNAnexus, which the data contributor has `upload` privileges to. This project should have a name in the form of `SGFD_<your_organization's_name>`
+Each data contributor will have 1 project on DNAnexus, which the data contributor has `upload` privileges to. This project should have a name in the form of `CHORUS_<your_organization's_name>`
 
 ## File and Folder Organization
 
@@ -28,7 +28,7 @@ It is **imperative** that you follow the organization structure below for files 
 - Deposit the cohort vcf into the corresponding folder
 - Execute the cohort vcf --> Database applet 
 
-*instructions forthcoming, in the interim, administrators of the SGFD project will assist you through the data ingest process*
+*instructions forthcoming, in the interim, administrators of the CHORUS project will assist you through the data ingest process*
 
 ## Contributor Project Structure
 
