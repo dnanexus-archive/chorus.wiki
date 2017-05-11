@@ -1,4 +1,4 @@
-*This file describes how to name cohorts in a systematic manner*
+*This file describes how to name cohorts in a systematic manner.*
 
 Standardized abbreviations
 -----------
@@ -14,15 +14,11 @@ Standardized abbreviations
 Naming Convention and Examples
 -------------------------------
 
-First group of letters will have disease, control, project name. If the cohort is the control,it
-starts with `CTR` for control. This is so when sorted alphabetically, the `CTR`'s cluster
+The first group of letters will have the disease, control, and project name. If the cohort is the control, it
+starts with `CTR` for control. This is so that when all cohorts are sorted alphabetically, the `CTR`s cluster
 together by the eye.
 
-Examples: `T2D` for type 2 diabetes, or `CTR.T2D` if  control group for type II diabetes. If it's a project name,
-like `CTR.PRISM` (controls for `PRISM`)
+The second group of letters will be the ancestry if known.
 
-Second group of letters will be the ancestry, if known.
-
-For example:
-`RA_`         (RA Cohort, with no ethnicity specified)
-`CTR.RA_CHN`  (RA Control, Chinese population)
+Example:
+`CTR.SGVP_CHN_NUS`: a control group; from the Singapore Genome Variation Project; of Chinese ancestry; from the National University of Singapore
